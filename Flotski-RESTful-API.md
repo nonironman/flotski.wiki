@@ -2,7 +2,7 @@
 # Login Service
 * **URL**
 
-  /login/
+  /login
 
 * **Methods**
   <details><summary>`POST` login</summary>
@@ -31,7 +31,7 @@
  # Logout Service
  * **URL**
  
-   /login/
+   /logout
  
  * **Methods**
      <details><summary>`POST` logout</summary>
@@ -56,6 +56,7 @@
    ```
    </p>
    </details>
+   
 # User service
 * **URL**
    
@@ -222,7 +223,13 @@
    </p>
    </details>
    
+# Privileges service
+* **URL**
+  
+  /privileges
 
+  TODO
+  
 # Room service
 * **URL**
    
