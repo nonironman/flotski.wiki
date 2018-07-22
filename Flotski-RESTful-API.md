@@ -2,10 +2,10 @@
 # Login Service
 * **URL**
 
-  /login
+  /login/
 
 * **Methods**
-  <details><summary>`POST`</summary>
+  <details><summary>`POST` login</summary>
   <p>
    
   Request example
@@ -31,10 +31,10 @@
  # Logout Service
  * **URL**
  
-   /logout
+   /login/
  
  * **Methods**
-     <details><summary>`POST`</summary>
+     <details><summary>`POST` logout</summary>
      <p>
    
    Request example
@@ -129,6 +129,13 @@
            "message": "JSON_PARSE_ERROR"
        }
        ```
+   * `403` - user not found
+        ```json
+               {
+                   "code": 403,
+                   "message": "ACCESS_FORBIDDEN"
+               }
+        ```
    * `503` Server error
        ```json
        {
@@ -167,6 +174,13 @@
                "message": "USER_NOT_FOUND"
            }
        ```
+   * `403` - user not found
+        ```json
+               {
+                   "code": 403,
+                   "message": "ACCESS_FORBIDDEN"
+               }
+        ```
    * `503` - Internal Server Error
        ```json
            {
@@ -191,7 +205,7 @@
               "message": "USER_NOT_FOUND"
           }
       ```
-  * `404` - user not found
+  * `403` - user not found
      ```json
             {
                 "code": 403,
@@ -254,3 +268,5 @@
    Update existing guest
    * `DELETE`
    Delete existing guest
+ 
+    
