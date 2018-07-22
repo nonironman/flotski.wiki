@@ -229,14 +229,26 @@
    /rooms/:id
 
 * **Methods**
-   * `GET`
+   <details><summary>`GET`</summary>
+   <p>
    Return specified room info
-   * `POST`
+   </p>
+   </details>
+   <details><summary>`POST`</summary>
+   <p>
    Create new room ????
-   * `PUT`
+   </p>
+   </details>
+   <details><summary>`PUT`</summary>
+   <p>
    Update existing room
-   * `DELETE`
-   Delete existing room ??? 
+   </p>
+   </details>
+   <details><summary>`DELETE`</summary>
+   <p>
+   Delete existing room ???
+   </p>
+   </detailse> 
 
 
 # Booking service
@@ -245,28 +257,52 @@
    /book/:id
 
 * **Methods**
-   * `GET`
+   <details><summary>`GET`</summary>
+   <p>
    Return specified booking info
-   * `POST`
+   </p>
+   </details>
+   <details><summary>`POST`</summary>
+   <p>
    Create new booking
-   * `PUT`
+   </p>
+   </details>
+   <details><summary>`PUT`</summary>
+   <p>
    Update existing booking
-   * `DELETE`
+   </p>
+   </details>
+   <details><summary>`DELETE`</summary>
+   <p>
    Delete existing booking
-
+   </p>
+   </details>
+   
 # Guest service
 * **URL**
    
    /guest/:id
 
 * **Methods**
-   * `GET`
+   <details><summary>`GET`</summary>
+   <p>
    Return specified guest info
-   * `POST`
+   </p>
+   </details>
+   <details><summary>`POST`</summary>
+   <p>
    Create new guest
-   * `PUT`
+   </p>
+   </details>
+   <details><summary>`PUT`</summary>
+   <p>
    Update existing guest
-   * `DELETE`
+   </p>
+   </details>
+   <details><summary>`DELETE`</summary>
+   <p>
    Delete existing guest
+   </p>
+   </details>
  
     
