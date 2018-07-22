@@ -2,7 +2,7 @@
 # Login Service
 * **URL**
 
-  /login/
+  /login
 
 * **Methods**
   <details><summary>`POST`</summary>
@@ -31,7 +31,7 @@
  # Logout Service
  * **URL**
  
-   /login/
+   /logout
  
  * **Methods**
      <details><summary>`POST`</summary>
