@@ -27,32 +27,6 @@
   ```
   </p>
   </details>
-
-# Login Service
-* **URL**
-
-  /login/
-
-* **Methods**
-  * `POST` login
-  
-  Request example
-  ```json
-     {
-      "username": "user",
-      "password": "pass"
-      }
-
-  ```
-  Response examples
-  * `200`
-  * `403`
-  ```json
-      {
-          "code": 403,
-          "message": "ACCESS_FORBIDDEN"
-      }
-  ```
  
  # Logout Service
  * **URL**
@@ -60,7 +34,8 @@
    /login/
  
  * **Methods**
-   * `POST` login
+     <details><summary>`POST` logout</summary>
+     <p>
    
    Request example
    ```json
@@ -79,14 +54,16 @@
            "message": "ACCESS_FORBIDDEN"
        }
    ```
-   
+   </p>
+   </details>
 # User service
 * **URL**
    
    /users/:id
 
 * **Method**
-   * `GET`
+   <details><summary>`GET`</summary>
+   <p>
    Get specified user info
        
        Response examples:
@@ -112,7 +89,10 @@
             "message": "INTERNAL_SERVER_ERROR"
         }
         ```
-   * `POST`
+   </p>
+   </details>
+   <details><summary>`POST`</summary>
+   <p>
    Create new user
        
        Request example (application/json):
@@ -155,7 +135,10 @@
                "message": "INTERNAL_SERVER_ERROR"    
            }
            ```
-   * `PUT`
+    </p>
+    </detailse>
+    <details><summary>`PUT`</summary>
+    <p>
        Update existing user by id
    
        Request example (application/json):
@@ -190,6 +173,8 @@
                    "message": "INTERNAL_SERVER_ERROR"
                }
            ```
+    </p>
+    </details>
    * `DELETE`
    Delete existing user 
 
