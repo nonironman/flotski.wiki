@@ -5,11 +5,106 @@
 
 * **Method**
    * `GET`
-   Return specified user info
+   Get specified user info
+       
+       Response examples:
+       * `200`
+       ```json
+         {
+             "id": user_id,
+             "username": "user",
+             "description": "user description"
+         }
+        ```
+        * `404` - user not found
+        ```json
+        {
+           "code": 404,
+           "message": "USER_NOT_FOUND"
+        }
+        ```
+        * `503` - Internal server error
+        ```json
+        {
+            "code": 503,
+            "message": "INTERNAL_SERVER_ERROR"
+        }
+        ```
    * `POST`
    Create new user
+       
+       Request example (application/json):
+
+           ```json
+           {
+               "username": "user",
+               "password": "pass",
+               "description": "?????"
+           }
+           ```
+       
+       Response examples:
+
+       * `201` - created  
+           ```json
+           {
+               "username": "user",
+               "description": "???"
+           }
+           ```
+       * `409` - user already exist
+           ```json
+           {
+                "code": 409,
+                "message": "USER_EXIST"
+           }
+           ```
+       * `400` Bad request
+           ```json
+           {
+               "code": 400,
+               "message": "JSON_PARSE_ERROR"
+           }
+           ```
+       * `503` Server error
+           ```json
+           {
+               "code": 503,
+               "message": "INTERNAL_SERVER_ERROR"    
+           }
+           ```
    * `PUT`
-   Update existing user
+   Update existing user by id
+   Request example (application/json):
+       ```json
+       {
+           "username": "user",
+           "description": "description"
+       }
+       ```
+   Response examples:
+       * `200` - user updated
+       ```json
+           {
+               "id": user_id,
+               "username": "user",
+               "description": "user_description"
+           }
+       ```
+       * `404` - user not found
+       ```json
+           {
+               "code": 404,
+               "message": "USER_NOT_FOUND"
+           }
+       ```
+       * `503` - Internal Server Error
+       ```
+           {
+               "code": 503,
+               "message": "INTERNAL_SERVER_ERROR"
+           }
+       ```
    * `DELETE`
    Delete existing user 
 
