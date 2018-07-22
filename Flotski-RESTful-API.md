@@ -5,6 +5,35 @@
   /login/
 
 * **Methods**
+  <details><summary>`POST` login</summary>
+  <p>
+   
+  Request example
+  ```json
+     {
+      "username": "user",
+      "password": "pass"
+      }
+
+  ```
+  Response examples
+  * `200`
+  * `403`
+  ```json
+      {
+          "code": 403,
+          "message": "ACCESS_FORBIDDEN"
+      }
+  ```
+  </p>
+  </details>
+
+# Login Service
+* **URL**
+
+  /login/
+
+* **Methods**
   * `POST` login
   
   Request example
