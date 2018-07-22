@@ -140,44 +140,74 @@
     </details>
     <details><summary>`PUT`</summary>
     <p>
-       Update existing user by id
-   
-       Request example (application/json):
+   Update existing user by id
+
+   Request example (application/json):
+   ```json
+          {
+              "username": "user",
+              "description": "description"
+          }
+    ```
+
+   Response examples:
+
+   * `200` - user updated
        ```json
-              {
-                  "username": "user",
-                  "description": "description"
-              }
+           {
+               "id": "user_id",
+               "username": "user",
+               "description": "user_description"
+           }
         ```
-
-       Response examples:
-
-       * `200` - user updated
-           ```json
-               {
-                   "id": "user_id",
-                   "username": "user",
-                   "description": "user_description"
-               }
-            ```
-       * `404` - user not found
-           ```json
-               {
-                   "code": 404,
-                   "message": "USER_NOT_FOUND"
-               }
-           ```
-       * `503` - Internal Server Error
-           ```json
-               {
-                   "code": 503,
-                   "message": "INTERNAL_SERVER_ERROR"
-               }
-           ```
+   * `404` - user not found
+       ```json
+           {
+               "code": 404,
+               "message": "USER_NOT_FOUND"
+           }
+       ```
+   * `503` - Internal Server Error
+       ```json
+           {
+               "code": 503,
+               "message": "INTERNAL_SERVER_ERROR"
+           }
+       ```
     </p>
     </details>
-   * `DELETE`
-   Delete existing user 
+  <details><summary>`DELETE`</summary>
+  <p>
+  DELETE user by id
+
+  Response examples:
+
+  * `200` - user deleted
+
+  * `404` - user not found
+      ```json
+          {
+              "code": 404,
+              "message": "USER_NOT_FOUND"
+          }
+      ```
+  * `404` - user not found
+     ```json
+            {
+                "code": 403,
+                "message": "ACCESS_FORBIDDEN"
+            }
+     ```
+  * `503` - Internal Server Error
+      ```json
+          {
+              "code": 503,
+              "message": "INTERNAL_SERVER_ERROR"
+          }
+      ```
+   </p>
+   </details>
+   
 
 # Room service
 * **URL**
