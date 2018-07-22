@@ -61,7 +61,7 @@
    
    /users/:id
 
-* **Method**
+* **Methods**
    <details><summary>`GET`</summary>
    <p>
    Get specified user info
@@ -214,7 +214,7 @@
    
    /rooms/:id
 
-* **Method**
+* **Methods**
    * `GET`
    Return specified room info
    * `POST`
@@ -230,7 +230,7 @@
    
    /book/:id
 
-* **Method**
+* **Methods**
    * `GET`
    Return specified booking info
    * `POST`
@@ -245,7 +245,7 @@
    
    /guest/:id
 
-* **Method**
+* **Methods**
    * `GET`
    Return specified guest info
    * `POST`
@@ -254,5 +254,3 @@
    Update existing guest
    * `DELETE`
    Delete existing guest
- 
-    
