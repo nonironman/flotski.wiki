@@ -5,7 +5,7 @@
   /login/
 
 * **Methods**
-  <details><summary>`POST` login</summary>
+  <details><summary>`POST`</summary>
   <p>
    
   Request example
@@ -34,7 +34,7 @@
    /login/
  
  * **Methods**
-     <details><summary>`POST` logout</summary>
+     <details><summary>`POST`</summary>
      <p>
    
    Request example
