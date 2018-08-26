@@ -1,1 +1,0 @@
-![db_schema](https://yadi.sk/i/u8YtjylE3aZW2x)
